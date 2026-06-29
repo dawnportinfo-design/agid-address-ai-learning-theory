@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "address-ai-compatibility-policy-v0.1",
+  "parents": [
+    "address-morphism-theory",
+    "agid-postal-code-generation-theory"
+  ],
+  "adjacent": [
+    "zk-address-predicates",
+    "AddressGrid",
+    "country repositories"
+  ],
+  "rules": [
+    "AI may generate candidates but AMT decides resolution state.",
+    "AI may normalize or translate, but country model and source policy decide accepted formats.",
+    "AI may use postal-equivalent zones as features but must not redefine their lifecycle.",
+    "AI may request proof workflows but must not create or store proof-only secret material.",
+    "LLM outputs must be treated as suggestions unless verified by structured sources."
+  ]
+}

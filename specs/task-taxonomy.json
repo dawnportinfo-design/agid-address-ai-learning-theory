@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "address-ai-task-taxonomy-v0.1",
+  "tasks": [
+    {
+      "id": "address-parsing",
+      "title": "Address Parsing",
+      "output": ["country", "region", "municipality", "locality", "street", "block", "building", "unit"]
+    },
+    {
+      "id": "normalization",
+      "title": "Address Normalization",
+      "output": ["canonicalForm", "equivalenceClass", "warnings"]
+    },
+    {
+      "id": "translation",
+      "title": "Address Translation",
+      "output": ["targetLanguage", "targetScript", "formattedLines", "identityPreservationScore"]
+    },
+    {
+      "id": "completion",
+      "title": "Address Completion",
+      "output": ["candidates", "recallAtK", "ambiguityClass"]
+    },
+    {
+      "id": "validation",
+      "title": "Address Validation",
+      "output": ["validity", "contradictions", "missingFields", "sourceConfidence"]
+    },
+    {
+      "id": "geocoding",
+      "title": "Geocoding and Reverse Geocoding",
+      "output": ["coordinateCandidate", "uncertaintyRadius", "sourceConfidence"]
+    },
+    {
+      "id": "delivery-optimization",
+      "title": "Delivery Optimization",
+      "output": ["routeScore", "timeEstimate", "depotAssignment", "handoffMode"]
+    },
+    {
+      "id": "llm-assistant",
+      "title": "LLM Address Assistant",
+      "output": ["answer", "transformation", "explanation", "safetyWarnings"]
+    }
+  ]
+}
+

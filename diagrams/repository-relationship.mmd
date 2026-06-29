@@ -1,0 +1,16 @@
+flowchart TD
+  AMT["address-morphism-theory"]
+  Postal["agid-postal-code-generation-theory"]
+  Country["country / region repositories"]
+  Grid["AddressGrid"]
+  AI["agid-address-ai-learning-theory"]
+  ZK["zk-address-predicates"]
+  Apps["AGID apps and APIs"]
+
+  AMT --> AI
+  Postal --> AI
+  Country --> AI
+  Grid --> AI
+  AI --> Apps
+  AI --> ZK
+
