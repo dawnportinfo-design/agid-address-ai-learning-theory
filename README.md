@@ -4,6 +4,9 @@ AGID Address AI Learning Theory defines a safe AI layer for address parsing,
 normalization, translation, completion, validation, geocoding, delivery
 optimization, and address-question answering.
 
+Shared compatibility schemas and cross-layer vectors are maintained in
+[`agid-interoperability-contracts`](https://github.com/dawnportinfo-design/agid-interoperability-contracts).
+
 The goal is not to make an LLM the source of truth. The goal is to maximize
 learning efficiency while preserving address identity, country-specific rules,
 privacy boundaries, and AGID / AMT compatibility.
